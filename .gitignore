@@ -1,0 +1,20 @@
+# Build outputs
+**/target/
+project/project/
+project/target/
+
+# IDE & tool files
+.bsp/
+.idea/
+*.iml
+.vscode/
+.metals/
+.bloop/
+
+# Runtime artifacts
+artifacts/
+logs/
+state/
+
+# OS files
+.DS_Store

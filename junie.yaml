@@ -1,0 +1,17 @@
+routes:
+  - when: "tag scala"
+    worker: "codex-scala"
+  - when: "tag angular"
+    worker: "codex-angular"
+  - when: "always"
+    worker: "codex-scala"
+checks:
+  - "echo Running Junie checks"
+policies:
+  write-mode: "branch"
+  branch-prefix: "junie/"
+  require-approval: false
+preferences:
+  coding-style: "scala-functional-cats"
+  angular-style: "standalone-signals"
+  risk-level: "low"
