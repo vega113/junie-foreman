@@ -12,9 +12,9 @@ project/target/
 .bloop/
 
 # Runtime artifacts
-artifacts/
-logs/
-state/
+/artifacts/
+/logs/
+/state/
 
 # OS files
 .DS_Store

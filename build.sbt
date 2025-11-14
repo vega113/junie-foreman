@@ -24,7 +24,12 @@ lazy val core = project.in(file("foreman-core"))
 
 lazy val cli = project.in(file("foreman-cli"))
   .dependsOn(core, infra, workers, dashboard)
-  .settings(libraryDependencies += "org.typelevel" %% "cats-effect" % "3.5.4")
+  .settings(
+    libraryDependencies ++= Seq(
+      "org.typelevel" %% "cats-effect" % "3.5.4",
+      "org.typelevel" %% "munit-cats-effect-3" % "1.0.7" % Test
+    )
+  )
 
 lazy val workers = project.in(file("foreman-workers"))
   .dependsOn(core)

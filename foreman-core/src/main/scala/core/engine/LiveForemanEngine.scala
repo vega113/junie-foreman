@@ -22,7 +22,7 @@ class LiveForemanEngine(
   workerProvider: WorkerProvider,
   git: GitService,
   checks: CheckRunner
-):
+) extends ForemanEngine:
   def planTask(taskId: String): IO[ExecutionPlan] =
     for
       task <- TaskLoader.load(taskId)
